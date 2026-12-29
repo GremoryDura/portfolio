@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050505">
+<meta name="description" content="Gremory — Roblox 3D Artist, Modeler and Sculptor.">
+<title>GREMORY — Roblox 3D Artist</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="custom-background" aria-hidden="true"></div><div class="grid-bg"></div>
+<header class="topbar">
+  <a class="identity" href="#home" aria-label="Gremory home">
+    <span class="identity-label">ROBLOX<br>3D ARTIST</span>
+    <img src="assets/gremory-logo-mono.png" alt="Gremory logo" class="nav-logo">
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="#home">HOME</a><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero shell" id="home">
+  <div class="hero-inner">
+    <div class="hero-logo-wrap"><img src="assets/gremory-logo-mono.png" alt="Gremory" class="hero-logo"></div>
+    <p class="tagline">3D Artist <span>·</span> Modeler <span>·</span> Sculptor</p>
+    <div class="commission-wrap">
+      <span class="commission-pill" id="commissionPill"><i class="commission-dot"></i><span id="commissionText">COMMISSIONS OPEN</span></span>
+    </div>
+    <a class="scroll-cue" href="#work">SCROLL TO EXPLORE <span>↓</span></a>
+  </div>
+  <div class="hero-foot"><span>ROBLOX 3D ARTIST / DIGITAL CREATOR</span><span>GREMORY © <span id="year"></span></span></div>
+</section>
+
+<section class="archive shell" id="work">
+  <div class="archive-heading">
+    <div><div class="eyebrow">◆ &nbsp; THE ARCHIVE</div><h2>All works</h2>
+      <p>Every model, sculpt and effect I've made for Roblox. Click any piece to see it bigger.</p></div>
+    <div class="archive-count"><strong id="count">06</strong><span>PROJECTS<br>ARCHIVED</span></div>
+  </div>
+  <div class="toolbar">
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter active" data-filter="all">ALL</button><button class="filter" data-filter="weapons">WEAPONS</button><button class="filter" data-filter="characters">CHARACTERS</button><button class="filter" data-filter="clothing">CLOTHING</button><button class="filter" data-filter="other">OTHER</button><button class="filter" data-filter="sculpts">SCULPTS</button>
+    </div>
+    <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search models or games..." aria-label="Search projects"></label>
+  </div>
+  <div class="project-grid" id="projectGrid">
+    <article class="project-card" data-category="weapons" data-search="poseidon trident ragnarok gods mortals">
+      <button class="project-open" data-title="Poseidon Trident" data-subtitle="Ragnarok Gods vs Mortals · Weapons" data-image="images/poseidon-trident.jpg" aria-label="Preview Poseidon Trident">
+        <div class="project-image p1"><span class="project-tag">01 / WEAPONS</span><span class="image-hint">ADD YOUR RENDER</span><span class="corner-mark">↗</span></div>
+      </button><div class="project-info"><div><h3>Poseidon Trident</h3><p>RAGNAROK GODS VS MORTALS</p></div><span class="category-pill">WEAPONS</span></div>
+    </article>
+    <article class="project-card" data-category="weapons" data-search="rengoku nichirin personal katana">
+      <button class="project-open" data-title="Rengoku Nichirin" data-subtitle="Personal · Weapons" data-image="images/rengoku-nichirin.jpg" aria-label="Preview Rengoku Nichirin">
+        <div class="project-image p2"><span class="project-tag">02 / WEAPONS</span><span class="image-hint">ADD YOUR RENDER</span><span class="corner-mark">↗</span></div>
+      </button><div class="project-info"><div><h3>Rengoku Nichirin</h3><p>PERSONAL</p></div><span class="category-pill">WEAPONS</span></div>
+    </article>
+    <article class="project-card" data-category="characters" data-search="bigmomskin anime squadron character">
+      <button class="project-open" data-title="BigMomSkin" data-subtitle="Anime Squadron · Characters" data-image="images/bigmomskin.jpg" aria-label="Preview BigMomSkin">
+        <div class="project-image p3"><span class="project-tag">03 / CHARACTERS</span><span class="image-hint">ADD YOUR RENDER</span><span class="corner-mark">↗</span></div>
+      </button><div class="project-info"><div><h3>BigMomSkin</h3><p>ANIME SQUADRON</p></div><span class="category-pill">CHARACTERS</span></div>
+    </article>
+    <article class="project-card" data-category="clothing" data-search="haori clothing texture">
+      <button class="project-open" data-title="Haori Texture" data-subtitle="Personal · Clothing" data-image="images/haori-texture.jpg" aria-label="Preview Haori Texture">
+        <div class="project-image p4"><span class="project-tag">04 / CLOTHING</span><span class="image-hint">ADD YOUR RENDER</span><span class="corner-mark">↗</span></div>
+      </button><div class="project-info"><div><h3>Haori Texture</h3><p>PERSONAL</p></div><span class="category-pill">CLOTHING</span></div>
+    </article>
+    <article class="project-card" data-category="sculpts" data-search="character sculpt zbrush">
+      <button class="project-open" data-title="Character Sculpt" data-subtitle="Personal · Sculpts" data-image="images/character-sculpt.jpg" aria-label="Preview Character Sculpt">
+        <div class="project-image p5"><span class="project-tag">05 / SCULPTS</span><span class="image-hint">ADD YOUR RENDER</span><span class="corner-mark">↗</span></div>
+      </button><div class="project-info"><div><h3>Character Sculpt</h3><p>PERSONAL</p></div><span class="category-pill">SCULPTS</span></div>
+    </article>
+    <article class="project-card" data-category="other" data-search="vfx slash effect flipbook">
+      <button class="project-open" data-title="Slash Effect" data-subtitle="Game VFX · Other" data-image="images/slash-effect.jpg" aria-label="Preview Slash Effect">
+        <div class="project-image p6"><span class="project-tag">06 / OTHER</span><span class="image-hint">ADD YOUR RENDER</span><span class="corner-mark">↗</span></div>
+      </button><div class="project-info"><div><h3>Slash Effect</h3><p>GAME VFX</p></div><span class="category-pill">OTHER</span></div>
+    </article>
+  </div>
+  <div class="empty-state" id="emptyState" hidden>No projects match that search.</div>
+  <p class="archive-note">A CONTINUOUSLY GROWING COLLECTION &nbsp; / &nbsp; UPDATED AS I CREATE</p>
+</section>
+
+<section class="about shell" id="about">
+  <div><div class="eyebrow">◆ &nbsp; BEHIND THE WORK</div><h2>About <span>me.</span></h2></div>
+  <div class="about-text">
+    <p class="lead">I'm Gremory — a Roblox 3D Artist, Modeler and Sculptor focused on creating detailed assets and memorable experiences.</p>
+    <p>My work spans weapon and character modeling, clothing, sculpting, texturing and visual effects. This archive is a collection of the projects I've made and the craft I'm continually developing.</p>
+    <div class="tools"><span>BLENDER</span><span>SUBSTANCE PAINTER</span><span>ZBRUSH</span><span>ROBLOX STUDIO</span><span>3D MODELING</span><span>TEXTURING</span></div>
+  </div>
+</section>
+
+<section class="contact shell" id="contact">
+  <div class="eyebrow">◆ &nbsp; GET IN TOUCH</div>
+  <h2>Contact me<span>.</span></h2>
+  <p class="contact-intro">Find me around the web or reach out directly.</p>
+  <div class="contact-links">
+    <a class="contact-card" href="https://guns.lol/" target="_blank" rel="noreferrer"><span class="contact-icon">↗</span><strong>guns.lol</strong><small>GUNS.LOL</small></a>
+    <a class="contact-card" href="https://discord.com/" target="_blank" rel="noreferrer"><span class="contact-icon">⌁</span><strong>Discord</strong><small>DISCORD PORTFOLIO</small></a>
+    <a class="contact-card" href="https://www.roblox.com/" target="_blank" rel="noreferrer"><span class="contact-icon">◇</span><strong>Roblox</strong><small>ROBLOX ACCOUNT</small></a>
+  </div>
+  <div class="discord-line"><span>DISCORD USERNAME</span><strong>gremoryys</strong><button id="copyDiscord" type="button">COPY USERNAME</button><em id="copyFeedback" aria-live="polite"></em></div>
+  <p class="contact-note">For commissions, collaborations, or project inquiries, feel free to reach out.</p>
+</section>
+</main>
+
+<footer class="footer shell"><a class="wordmark" href="#home"><img src="assets/gremory-logo-mono.png" alt=""> GREMORY</a><span>ROBLOX 3D ARTIST · MODELER · SCULPTOR</span><span>© <span id="yearFooter"></span></span></footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="lightboxClose" aria-label="Close preview">×</button><div class="lightbox-content"><div class="lightbox-image" id="lightboxImage"></div><div class="lightbox-caption"><h3 id="lightboxTitle"></h3><p id="lightboxSubtitle"></p></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="script.js"></script>
+</body></html>
