@@ -27,3 +27,17 @@ async function loadPortfolio(){if(!configured()||!window.supabase)return;const d
  });updateGallery();
 }
 loadPortfolio().catch(err=>console.warn("Portfolio database is not configured yet:",err));
+
+function webUrl(v){v=String(v||"").trim();if(!v)return"";if(!/^https?:\/\//i.test(v))v="https://"+v;try{return new URL(v).href}catch{return""}}
+function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
+async function loadContributions(){if(!configured()||!window.supabase)return;const db=window.supabase.createClient(window.SUPABASE_CONFIG.url,window.SUPABASE_CONFIG.anonKey);
+ const {data,error}=await db.from("contributions").select("*").order("sort_order",{ascending:true}).order("created_at",{ascending:false});
+ if(error){console.warn("Contributions:",error.message);return}if(!data.length)return;
+ const grid=document.getElementById("contribGrid");grid.innerHTML="";
+ data.forEach(g=>{const card=el("article","contrib-card");const media=el("div","project-image");if(g.image_url){const img=el("img");img.src=g.image_url;img.alt=g.name;img.loading="lazy";media.append(img)}else media.append(el("span","image-hint",g.name));
+  const body=el("div","contrib-body");body.append(el("h3","",g.name));const stats=el("div","contrib-stats");
+  [["VISITS",g.visits],["DISCORD MEMBERS",g.discord_members]].forEach(([label,value])=>{if(!value)return;const box=el("div");box.append(el("strong","",value),el("span","",label));stats.append(box)});
+  const links=el("div","contrib-links");[["PLAY ON ROBLOX",g.roblox_url],["JOIN DISCORD",g.discord_url]].forEach(([label,url])=>{const href=webUrl(url);if(!href)return;const a=el("a","",label);a.href=href;a.target="_blank";a.rel="noopener noreferrer";links.append(a)});
+  body.append(stats,links);card.append(media,body);grid.append(card)});
+ document.getElementById("gameCount").textContent=String(data.length).padStart(2,"0");document.getElementById("contribEmpty").hidden=true}
+loadContributions().catch(err=>console.warn("Contributions:",err));
